@@ -323,3 +323,29 @@
 .rotate-y-180 {
   transform: rotateY(180deg);
 }
+
+
+/* ===== Modern design refresh ===== */
+:root{--radius:1rem}
+html{scroll-behavior:smooth}
+body{background:linear-gradient(135deg,#eef2ff 0%,#f8fafc 48%,#ecfeff 100%);color:#0f172a;font-family:Inter,Outfit,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.dark body{background:linear-gradient(135deg,#020617,#0f172a 55%,#111827);color:#e2e8f0}
+main>*{opacity:1!important}
+h1,h2,h3{letter-spacing:-.03em;color:#0f172a}
+.dark h1,.dark h2,.dark h3{color:#f8fafc}
+.text-muted-foreground{color:#475569!important}
+.dark .text-muted-foreground{color:#cbd5e1!important}
+aside{background:rgba(255,255,255,.9)!important;backdrop-filter:blur(16px);border-right:1px solid #e2e8f0!important;box-shadow:8px 0 30px rgba(15,23,42,.05)}
+.dark aside{background:rgba(2,6,23,.92)!important;border-color:#1e293b!important}
+.bg-card{border-radius:20px!important;border:1px solid rgba(148,163,184,.28)!important;box-shadow:0 12px 32px rgba(15,23,42,.07)!important}
+button{border-radius:12px!important;font-weight:600;transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+button:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(99,102,241,.18)}
+button:active{transform:translateY(0)}
+button:focus-visible,a:focus-visible{outline:3px solid rgba(99,102,241,.35);outline-offset:2px}
+input:not([type=checkbox]):not([type=radio]):not([type=range]),textarea,select{border-radius:12px!important;border:1px solid #cbd5e1!important;background:#fff!important;color:#0f172a!important}
+.dark input:not([type=checkbox]):not([type=radio]):not([type=range]),.dark textarea,.dark select{background:#0f172a!important;color:#f8fafc!important;border-color:#334155!important}
+input:focus,textarea:focus,select:focus{outline:3px solid rgba(99,102,241,.25)!important;border-color:#6366f1!important}
+a{transition:color .2s ease,background .2s ease}
+::selection{background:#6366f1;color:#fff}
+@media(max-width:768px){main{padding:1rem!important}h1{font-size:1.85rem!important;line-height:1.15!important}button{min-height:42px}.bg-card{border-radius:16px!important}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
