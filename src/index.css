@@ -349,3 +349,8 @@ a{transition:color .2s ease,background .2s ease}
 ::selection{background:#6366f1;color:#fff}
 @media(max-width:768px){main{padding:1rem!important}h1{font-size:1.85rem!important;line-height:1.15!important}button{min-height:42px}.bg-card{border-radius:16px!important}}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+main .bg-card,main h1,main h2,main h3,main p,main span,main button{opacity:1!important}
+body{overflow-x:hidden}
+
+
